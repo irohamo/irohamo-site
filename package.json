@@ -9,13 +9,13 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.1",
-    "@astrojs/preact": "^6.1.1",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/preact": "^6.1.7",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
-    "astro": "^7.4.2",
+    "@vercel/speed-insights": "^2.1.1",
+    "astro": "^7.5.1",
     "devicon": "^2.18.0",
     "p5": "^2.0.5",
     "preact": "^10.29.8"
